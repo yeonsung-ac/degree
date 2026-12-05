@@ -240,6 +240,15 @@
           "url": "https://yeonsungai19-ops.github.io/",
           "image": "assets/simheeheon.webp",
           "title": "심희현 · 여행과 AI 창작 기록"
+        },
+        {
+          "id": "cb-professor-case-03",
+          "name": "부트캠프 사례 03",
+          "order": 3,
+          "instructorOnly": true,
+          "url": "https://yeonsungai27-art.github.io/",
+          "image": "assets/junghyoju.webp",
+          "title": "정효주 · ZERO° 작품 모음"
         }
       ],
       "mark": "CB"
