@@ -172,16 +172,17 @@
           "name": "정예원",
           "order": 14,
           "url": "https://jyw060325-ship-it.github.io/",
-          "image": "",
+          "image": "assets/consumer/jyw-game.webp",
           "title": "정예원 홈페이지"
         },
         {
           "id": "cb-23f3bdff3eb3",
           "name": "정은서",
           "order": 15,
-          "url": "",
-          "image": "",
-          "title": "홈페이지 준비 중"
+          "url": "https://yeonsung-ac.github.io/degree/",
+          "image": "assets/consumer/assignment-exempt-v3.webp",
+          "title": "과제 제출 면제 · 조기 취업",
+          "fixedVideoUrl": "https://youtu.be/2QvriSaxV1E?si=Ch2FOqZFL16bpGYb"
         },
         {
           "id": "cb-b33ebcec30be",
