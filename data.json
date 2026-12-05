@@ -142,7 +142,7 @@
           "name": "오다은",
           "order": 12,
           "url": "https://a01088924154-art.github.io/",
-          "image": "assets/consumer/a01088924154-art.webp",
+          "image": "assets/consumer/a01088924154-game.webp",
           "title": "오다은의 홈페이지",
           "defaultUpload": {
             "memberId": "cb-97cbba1097ed",
@@ -227,7 +227,10 @@
           "id": "cb-professor-case-01",
           "name": "부트캠프 사례 01",
           "order": 1,
-          "instructorOnly": true
+          "instructorOnly": true,
+          "url": "https://parkbokeun.github.io/",
+          "image": "assets/parkbokeun.webp",
+          "title": "박보근 · PLAY & SOUND"
         },
         {
           "id": "cb-professor-case-02",
